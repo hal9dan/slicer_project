@@ -1,0 +1,70 @@
+# ---- Build directories ----
+build/
+build-debug/
+build-release/
+out/
+bin/
+lib/
+
+# ---- Debug files ----
+app/
+
+
+# ---- CMake ----
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
+_Dependencies/
+_deps/
+
+# ---- GoogleTest downloaded by FetchContent ----
+googletest/
+googlemock/
+
+# ---- Visual Studio / MSVC ----
+*.obj
+*.idb
+*.tlog
+*.log
+*.ilk
+*.dll
+*.lib
+*.exp
+
+# VS 
+*.ipch
+*.opendb
+*.VC.db
+*.VC.opendb
+
+# ---- VSCode ----
+.vscode/
+.vscode-test/
+
+# ---- Visual Studio ----
+.vs/
+
+# ---- General C++ ----
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.out
+
+# ---- OS-specific ----
+# macOS
+.DS_Store
+# Windows
+Thumbs.db
+desktop.ini
+
+# ---- Generated files ----
+*.generated.cpp
+*.generated.hpp
+
+# ---- Imgui ----
+imgui.ini
+
