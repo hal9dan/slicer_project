@@ -1,4 +1,4 @@
-# MECH524 Project: Voxel Printer Slicer
+# Voxel Printer Slicer
 
 ## Basic Information
 - **Language Used:** C++
